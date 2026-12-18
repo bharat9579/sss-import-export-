@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBEDA8"/><stop offset=".55" stop-color="#F8E58C"/><stop offset="1" stop-color="#E9CF5C"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#002147"/><rect x="8" y="8" width="48" height="48" rx="12" fill="url(#g)"/><text x="32" y="39.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#001530" text-anchor="middle" letter-spacing=".5">SSS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3df9f"/>
+      <stop offset=".55" stop-color="#c7a45b"/>
+      <stop offset="1" stop-color="#967338"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3 59 58H5Z" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="url(#gold)" stroke="#967338" stroke-width=".35" font-family="Georgia, 'Times New Roman', serif" font-weight="700" text-anchor="middle">
+    <text x="29" y="49" font-size="35">S</text>
+    <text x="38" y="43" font-size="32" fill="#f0d78d" stroke="#b89a55">S</text>
+  </g>
+</svg>

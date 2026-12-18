@@ -1079,7 +1079,7 @@ h3 { font-weight: 500; letter-spacing: -.015em; }
 .sl { display: none; }
 html.sl-on, html.sl-on body { overflow: hidden; }
 html.sl-on .sl { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
-  background: radial-gradient(ellipse at 50% 42%, #fbfbf6 0%, #f5f3ed 55%, #f4f2ea 100%); transition: clip-path .85s cubic-bezier(.76, 0, .24, 1); clip-path: inset(0 0 0 0); }
+  background: radial-gradient(ellipse at 50% 42%, #ffffff 0%, var(--ivory) 55%, #f1eee3 100%); transition: clip-path .85s cubic-bezier(.76, 0, .24, 1); clip-path: inset(0 0 0 0); }
 .sl--out { clip-path: inset(0 0 100% 0) !important; }
 .sl__video { display: block; width: auto; height: auto; max-width: min(90vw, 430px); max-height: 82vh; object-fit: contain; }
 
